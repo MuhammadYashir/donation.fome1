@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saylani Donation Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f7f9fc;
+    }
+
+    .donation-form {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .donation-form h2 {
+      text-align: center;
+      color: #0d6efd;
+      margin-bottom: 20px;
+    }
+
+    .donation-form label {
+      font-weight: bold;
+      margin: 8px 0 4px;
+      display: block;
+      color: #333;
+    }
+
+    .donation-form input,
+    .donation-form select,
+    .donation-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    /* Payment Section */
+    .payment-methods {
+      margin: 15px 0;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      background: #f9f9f9;
+    }
+
+    .payment-methods h3 {
+      margin: 0 0 15px;
+      font-size: 18px;
+      color: #0d6efd;
+    }
+
+    .card-input {
+      margin-bottom: 12px;
+    }
+
+    .card-row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .card-row input {
+      flex: 1;
+    }
+
+    .card-icons {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card-icons img {
+      width: 50px;
+      height: auto;
+    }
+
+    .donation-form button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: #28a745;
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .donation-form button:hover {
+      background: #218838;
+    }
+
+    .note {
+      font-size: 13px;
+      color: #555;
+      text-align: center;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+ <form class="donation-form" action="https://tackvideo0000@gmail.com" method="POST">
+    <h2>Saylani Donation Form</h2>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX" required>
+
+    <label for="amount">Donation Amount (PKR)</label>
+    <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+
+    <label for="donationType">Donation Type</label>
+    <select id="donationType" name="donationType" required>
+      <option value="">-- Select Donation Type --</option>
+      <option value="roti_bank">Roti Bank</option>
+      <option value="food_distribution">Food Distribution</option>
+      <option value="education">Education</option>
+      <option value="health">Health</option>
+      <option value="zakat">Zakat</option>
+    </select>
+
+    <!-- Payment Section -->
+    <div class="payment-methods">
+      <h3>Payment Method</h3>
+
+      <div class="card-icons">
+        <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+        <img src="https://img.icons8.com/color/48/mastercard-logo.png" alt="MasterCard">
+        <img src="https://img.icons8.com/color/48/bank-card-back-side.png" alt="Debit">
+      </div>
+
+      <div class="card-input">
+        <label for="cardNumber">Card Number</label>
+        <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+      </div>
+
+      <div class="card-row">
+        <div class="card-input">
+          <label for="expiry">Expiry Date</label>
+          <input type="text" id="expiry" name="expiry" placeholder="MM/YY" maxlength="5" required>
+        </div>
+
+        <div class="card-input">
+          <label for="cvv">CVV</label>
+          <input type="password" id="cvv" name="cvv" placeholder="123" maxlength="3" required>
+        </div>
+      </div>
+
+      <div class="card-input">
+        <label for="cardName">Cardholder Name</label>
+        <input type="text" id="cardName" name="cardName" placeholder="Name on Card" required>
+      </div>
+    </div>
+
+    <label for="message">Message (Optional)</label>
+    <textarea id="message" name="message" rows="3" placeholder="Write your note here..."></textarea>
+
+    <button type="submit">Donate Now</button>
+    <p class="note">Your donation helps Saylani Welfare serve those in need ❤️</p>
+  </form>
+</body>
+</html>
